@@ -1,0 +1,8 @@
+[package]
+name = "rust-cli-toolbox"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "A collection of practical, composable Rust command-line utilities."
+
+[dependencies]
